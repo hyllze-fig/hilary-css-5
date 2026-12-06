@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#d6e7ff">
+    <title>Login</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a74ff'/%3E%3Ctext x='16' y='23' font-size='19' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3EH%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+    <div class="wallpaper" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="streak"></i></div>
+
+    <main class="login pop">
+
+        <!-- profile photo (put photo_pro.jpg in this same folder) -->
+        <figure class="avatar sm">
+            <span class="photo"><img class="pic" src="photo_pro.jpg" alt="Photo of Hilary Zaire D. Malbasias"></span>
+        </figure>
+
+        <!-- PAGE HEADING -->
+        <h1>Login</h1>
+        <p class="sub">Welcome! Sign in to view Hilary's profile.</p>
+
+        <!-- LOGIN FORM: sends the user to profile.html when submitted -->
+        <form action="profile.html" method="get">
+
+            <div class="group">
+                <!-- USERNAME FIELD -->
+                <div class="field">
+                    <label class="sr" for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Username" autocomplete="username" required>
+                </div>
+
+                <!-- PASSWORD FIELD -->
+                <div class="field">
+                    <label class="sr" for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Password" autocomplete="current-password" required>
+                </div>
+            </div>
+
+            <!-- LOGIN BUTTON -->
+            <input type="submit" value="Login">
+
+        </form>
+
+    </main>
+
+</body>
+</html>
